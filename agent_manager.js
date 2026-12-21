@@ -17,6 +17,9 @@ const fetchAvalaiablePlans = tool({
 });
 
 const processRefund = tool({
+  name: "process_refund",
+    description: "Process a customer's refund request.",
+
     parameters: z.object({
         customerId: z.string().describe('id of the customer'),
         reason: z.string().describe('reason for refund')
